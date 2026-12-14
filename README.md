@@ -251,4 +251,11 @@ Releases are tagged manually (`git tag vX.Y.Z` on main), which triggers the GHCR
 
 Snagbox downloads media you already have the right to access. You are responsible for complying with the terms of each site and with copyright law. The authors do not grant any license to third-party content.
 
-MIT
+[MIT](LICENSE)
+
+## Related
+
+- [Vidyoza](https://github.com/fabwaseem/vidyoza): a full downloader app (web and desktop) with its own engine
+- [Reelspan](https://reelspan.com): schedule and publish your social posts across platforms
+
+Built by [Waseem Anjum](https://fabwaseem.com).
